@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-16T00:37:23Z",
-  "next_update": "2026-12-16T06:37:23Z",
+  "generated_at": "2026-12-16T03:02:53Z",
+  "next_update": "2026-12-16T09:02:53Z",
   "factors": {
     "breadth": {
-      "score": 71,
+      "score": 67,
       "raw": {
-        "pct_above_20ma": 59.2,
-        "pct_above_50ma": 87.8,
+        "pct_above_20ma": 55.1,
+        "pct_above_50ma": 85.7,
         "stocks_sampled": 49
       }
     },
     "fii_proxy": {
-      "score": 44,
+      "score": 48,
       "raw": {
-        "inr_20d_chg_pct": 0.0,
+        "inr_20d_chg_pct": -1.6,
         "midcap_vs_largecap_20d_chg": -1.29,
-        "inr_component": 50,
+        "inr_component": 58,
         "risk_on_component": 37
       }
     },
     "macro": {
-      "score": 53,
+      "score": 61,
       "raw": {
-        "inr_vs_1y_range_pct": 50.0,
+        "inr_vs_1y_range_pct": 31.1,
         "vix_20d_avg": 15.78,
-        "inr_component": 50,
+        "inr_component": 69,
         "vix_component": 55
       }
     }
@@ -156,6 +156,7 @@
     "nifty_ema50": 24794.26,
     "nifty_ema200": 24383.14,
     "nifty_bars": 245,
-    "vix_20d_avg": 15.78
+    "vix_20d_avg": 15.78,
+    "inr_current": 91.98
   }
 }
